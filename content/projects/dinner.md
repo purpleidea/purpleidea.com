@@ -18,20 +18,20 @@ turkey are 100% vegetarian. (We have our standard turkey gravy and a vegetarian
 alternative.) We'll typically have additional donated dishes in limited
 quantities, many of which have included vegan options as well.)
 
-A core team of volunteers plans the event each year, and prep work is done by a
-small army of volunteers on December 24th, with the actual meal served by an
-even greater contingent of volunteers on December 25th. Service runs from 1pm to
-7pm. We typically serve around ~1,000 meals.
+I lead a team of core volunteers that plans the event each year, prep work is
+done by a small army of volunteers on December 24th, with the actual meal served
+by an even greater contingent of volunteers on December 25th. We typically serve
+over ~1,000 meals. Over ~200 volunteers and donors make it happen annually.
 
-The dinner has moved locations on occasion, but this year we are at the NDG
-Concordia Campus in Montreal, Canada.
+### Website
 
-### Flyer
+Please visit the official [Volunteer Dinner](https://volunteerdinner.net/)
+website.
 
-Please share the attached flyers with anyone you think could benefit from a free
-meal.
+### Poster
 
-(FLYER COMING SOON.)
+Please share the [official dinner poster](https://volunteerdinner.net/poster/)
+with anyone you think could benefit from a free meal.
 
 ### Turkeys
 
@@ -42,48 +42,23 @@ number has consequently increased.
 
 We don't have enough oven time to cook this many turkeys which is why volunteers
 donate them cooked, we break them down on the 24th, and we warm them up for
-service on the 25th. Please reach out if you can cook and/or donate a turkey.
+service on the 25th. See the [donation page](https://volunteerdinner.net/donate/)
+if you can cook or donate a turkey.
 
 ### Volunteers and Sponsors
 
 The dinner is only possible due to the generous donation of time, food, money
 and venue space from many individuals and organizations.
 
-If you would like to volunteer your time, or you or a business that you know
-would like to make a donation, please reach out.
-
-We're looking for volunteers to donate and cook turkeys, prep and serve meals,
-clean, serve drinks and desserts, and many other tasks.
-
-This year we'd like to especially thank:
-
-<style>
-	th, td {
-		padding: 10px; /* applies 10 pixels of padding to all sides */
-	}
-</style>
-<table>
-	<tr>
-		<th>Type</th>
-		<th>Sponsor</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>Venue</td>
-		<td><a href="https://concordia.ca/">Concordia University</a></td>
-		<td>Generous donation of kitchen and dining hall space.</td>
-	</tr>
-	<tr>
-		<td>Donation</td>
-		<td>Your Company Here</td>
-		<td>...</td>
-	</tr>
-</table>
+The official site has information on
+[volunteering](https://volunteerdinner.net/volunteer/) and
+[donating](https://volunteerdinner.net/donate/), and recognizes the
+[donors who support the dinner](https://volunteerdinner.net/donors/).
 
 ### Contact
 
-For more information, please reach us by email at:
-[volunteerdinner@googlegroups.com](mailto:volunteerdinner@googlegroups.com?subject=purpleidea.com-referral).
+For questions about the event,
+[contact the dinner team](https://volunteerdinner.net/contact/).
 
 ### More Information
 
